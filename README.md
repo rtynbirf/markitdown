@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/markitdown"><img src="banner.png" width="100%" alt="markitdown — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/markitdown@main/repo-muse.svg" width="100%" alt="Муза markitdown: мастерская ЛИНОТИП, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 232 | 33 | 510 | 2026-11-28 | 1 |
+| 237 | 36 | 519 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# markitdown
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/markitdown"><img src="banner.png" width="100%" alt="markitdown — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # markitdown
 
