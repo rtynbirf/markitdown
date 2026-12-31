@@ -9,3 +9,15 @@
 ## Квирки
 - Это ФОРК: файлы апстрима microsoft/markitdown не патчить; свои — только `.github/workflows/fork-diff.yml` и мемо. ×5-D: код не менял, только мемо (HEAD уже зелёный).
 - dependabot.yml форка — апстримовский, не тронут.
+
+## Зомби-очередь ×2 и отключённый тест-контур (2026-12-31, issue #6)
+
+- 40 queued-прогонов (Dependabot/CodeQL dynamic, 2026-11-12…20): повторная попытка
+  cancel по API → HTTP 409 «Cannot cancel a workflow run that has not been queued yet»
+  на все 40 (платформенное ограничение dynamic-ранов, подтверждает KNOWN-квирк из #2).
+  Зомби не исполнятся никогда: fork-очередь без раннеров; косметика, не риск.
+- tests.yml перевключён через API (state: active), Actions permissions = enabled/all —
+  workflow_dispatch при этом отдаёт HTTP 422 «Actions has been disabled for this repository».
+  Диагноз: fork-level suspend Actions (платформенный флаг GitHub, не видимый в REST API;
+  community discussions #209968/#210951/#214132/#214201). Снятие — только кнопка
+  re-enable на вкладке Actions форка (владелец, браузер) либо GitHub Support.
